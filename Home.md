@@ -221,3 +221,106 @@ You'll find here reference wiki that I use on all my tools. There are mainly Jso
 | 214 | Unknown 0xD6        |
 | 215 | Unknown 0xD7        |
 | 216 | Unknown             |
+
+
+# Magic Items
+
+| ID | Name                                   |
+|----|----------------------------------------|
+| 0  | Nothing                                |
+| 1  | Fire                                   |
+| 2  | Fira                                   |
+| 3  | Firaga                                 |
+| 4  | Blizzard                               |
+| 5  | Blizzara                               |
+| 6  | Blizzaga                               |
+| 7  | Thunder                                |
+| 8  | Thundara                               |
+| 9  | Thundaga                               |
+| 10 | Water                                  |
+| 11 | Aero                                   |
+| 12 | Bio                                    |
+| 13 | Demi                                   |
+| 14 | Holy                                   |
+| 15 | Flare                                  |
+| 16 | Meteor                                 |
+| 17 | Quake                                  |
+| 18 | Tornado                                |
+| 19 | Ultima                                 |
+| 20 | Apocalypse                             |
+| 21 | Cure                                   |
+| 22 | Cura                                   |
+| 23 | Curaga                                 |
+| 24 | Life                                   |
+| 25 | Full-life                              |
+| 26 | Regen                                  |
+| 27 | Esuna                                  |
+| 28 | Dispel                                 |
+| 29 | Protect                                |
+| 30 | Shell                                  |
+| 31 | Reflect                                |
+| 32 | Aura                                   |
+| 33 | Double                                 |
+| 34 | Triple                                 |
+| 35 | Haste                                  |
+| 36 | Slow                                   |
+| 37 | Stop                                   |
+| 38 | Blind                                  |
+| 39 | Confuse                                |
+| 40 | Sleep                                  |
+| 41 | Silence                                |
+| 42 | Break                                  |
+| 43 | Death                                  |
+| 44 | Drain                                  |
+| 45 | Pain                                   |
+| 46 | Berserk                                |
+| 47 | Float                                  |
+| 48 | Zombie                                 |
+| 49 | Meltdown                               |
+| 50 | Scan                                   |
+| 51 | Full-cure                              |
+| 52 | Wall                                   |
+| 53 | Rapture                                |
+| 54 | Percent                                |
+| 55 | Catastrophe                            |
+| 56 | The End                                |
+| 57 | Unknown 0x39                           |
+| 58 | Unknown 0x3A                           |
+| 59 | Unknown 0x3B                           |
+| 60 | Unknown 0x3C                           |
+| 61 | Unknown 0x3D                           |
+| 62 | Unknown 0x3E                           |
+| 63 | Unknown 0x3F                           |
+| 64 | Thunder Storm (Quezacotl)             |
+| 65 | Diamond Dust (Shiva)                  |
+| 66 | Hell Fire (Ifrit)                     |
+| 67 | Silent Voice (Sire)                   |
+| 68 | Brotherly Love (Brothers)             |
+| 69 | Dark Messenger (Diablos)              |
+| 70 | Ruby Light (Carbuncle)                |
+| 71 | Tsunami (Leviathan)                   |
+| 72 | Tornado Zone (Pandemona)              |
+| 73 | Holy Judgement (Cerberus)             |
+| 74 | Counter Rockets (Alexander)            |
+| 75 | Runaway Train (Doomtrain)             |
+| 76 | Mega Flare (Bahamut)                  |
+| 77 | 1,000 Needles (Cactuar)               |
+| 78 | Chef's Knife (Tonberry)               |
+| 79 | Eternal Breath (Eden)                 |
+| 80 | Unknown 0x50                           |
+| 81 | Unknown 0x51                           |
+| 82 | Unknown 0x52                           |
+| 83 | Unknown 0x53                           |
+| 84 | Unknown 0x54                           |
+| 85 | Unknown 0x55                           |
+| 86 | Unknown 0x56                           |
+| 87 | Unknown 0x57                           |
+| 88 | Unknown 0x58                           |
+| 89 | Unknown 0x59                           |
+| 90 | Unknown 0x5A                           |
+| 91 | Unknown 0x5B                           |
+| 92 | Unknown 0x5C                           |
+| 93 | Unknown 0x5D                           |
+| 94 | Unknown 0x5E                           |
+| 95 | Unknown 0x5F                           |
+| 96 | Unknown 0x60                           |
